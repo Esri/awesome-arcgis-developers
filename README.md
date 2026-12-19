@@ -60,6 +60,7 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 	- [ArcGIS integrations with OpenLayers](https://developers.arcgis.com/openlayers/) - Guide and tutorials to help you start building web apps with OpenLayers and ArcGIS location services.
 	- [ArcGIS integrations with Leaflet](https://developers.arcgis.com/esri-leaflet/) - Learn how to connect Leaflet apps with ArcGIS services using the Esri-maintained Esri Leaflet plugin and ArcGIS REST JS, including tutorials, API references, and sample code.
 	- [Esri-gl](https://github.com/muimsd/esri-gl) - A community-maintained plugin that enables the use of ArcGIS services in Mapbox GL JS and MapLibre GL JS applications.
+	- [maplibre-gl-esri](https://github.com/ignaciofagian/maplibre-gl-esri) - Community-maintained MapLibre GL JS plugins that draw ArcGIS layers with their own renderers, symbols, labels and legends, display map image layers, and load feature layers by tiles.
 
 - SDKs for Extending ArcGIS Products:
 	- [ArcGIS CityEngine SDKs (C++)](https://github.com/esri/cityengine-sdk) - C++ APIs, documentation, and examples for the Procedural Runtime (PRT).
